@@ -1,0 +1,104 @@
+
+/* TRUSTLLM PREMIUM ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 8px rgba(56,189,248,0.12);
+    }
+    50% {
+        box-shadow: 0 0 22px rgba(56,189,248,0.35);
+    }
+}
+
+@keyframes shine {
+    from { background-position: -200% 0; }
+    to { background-position: 200% 0; }
+}
+
+/* Page entrance */
+.stMainBlockContainer {
+    animation: fadeUp 0.7s ease-out;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    padding: 18px;
+    border: 1px solid rgba(56,189,248,0.18);
+    border-radius: 16px;
+    background: linear-gradient(135deg,
+        rgba(30,41,59,0.55),
+        rgba(15,23,42,0.8));
+    transition: all 0.35s ease;
+    animation: fadeUp 0.8s ease both;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-7px) scale(1.02);
+    border-color: #38bdf8;
+    animation: glow 2s infinite;
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stButton > button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(56,189,248,0.3);
+}
+
+/* Headings */
+h1, h2, h3 {
+    animation: fadeUp 0.8s ease both;
+}
+
+/* Input fields */
+.stTextInput input,
+.stTextArea textarea {
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 12px rgba(56,189,248,0.2);
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    transition: all 0.3s ease;
+}
+
+/* Tables */
+[data-testid="stDataFrame"] {
+    animation: fadeUp 0.9s ease both;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+    animation: fadeUp 0.5s ease both;
+    border-radius: 12px;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}

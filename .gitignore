@@ -1,0 +1,17 @@
+
+.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.streamlit/secrets.toml
+
+.DS_Store
+Thumbs.db
+trustllm.db
+backupapp.py
+TrustLLM_MSc_Project_Report.docx
