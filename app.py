@@ -22,7 +22,7 @@ MODEL_NAME = os.getenv(
 
 st.set_page_config(
     page_title="TrustLLM",
-    page_icon="ðŸ›¡ï¸",
+    page_icon="🛡️",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -141,7 +141,7 @@ def split_claims(text):
     chunks = re.split(r"(?<=[.!?])\s+|\n+", text.strip())
 
     return [
-        x.strip(" â€¢\t")
+        x.strip(" •\t")
         for x in chunks
         if len(x.strip()) > 12
     ]
@@ -170,9 +170,9 @@ def baseline_check_many(claims, evidence):
         score = float(score)
 
         verdict = (
-            "Potentially Supported â€” review evidence"
+            "Potentially Supported — review evidence"
             if score >= 0.25
-            else "Insufficient lexical match â€” review"
+            else "Insufficient lexical match — review"
         )
 
         results.append((
@@ -271,7 +271,7 @@ def save_analysis(user_id, claim, evidence, verdict, score, method):
 
 # ANALYSIS PAGE
 def analyze_page(user_id):
-    st.title("âœ¦ Hallucination Analysis")
+    st.title("✦ Hallucination Analysis")
 
     st.caption(
         "Evaluate AI-generated claims against trusted reference evidence."
@@ -280,7 +280,7 @@ def analyze_page(user_id):
     left, right = st.columns(2, gap="large")
 
     with left:
-        st.markdown("### ðŸ§  AI Generated Answer")
+        st.markdown("### 🧠 AI Generated Answer")
 
         answer = st.text_area(
             "LLM-generated answer",
@@ -290,7 +290,7 @@ def analyze_page(user_id):
         )
 
     with right:
-        st.markdown("### ðŸ“š Reference Evidence")
+        st.markdown("### 📚 Reference Evidence")
 
         evidence = st.text_area(
             "Evidence / reference text",
@@ -305,7 +305,7 @@ def analyze_page(user_id):
     )
 
     if st.button(
-        "âœ¦ ANALYZE CLAIMS",
+        "✦ ANALYZE CLAIMS",
         type="primary",
         use_container_width=True
     ):
@@ -455,10 +455,10 @@ def about_page():
     with st.container(key="about_page"):
         st.markdown("""
         <div class="about-header">
-            <h1>ðŸ§  TRUSTLLM</h1>
+            <h1>🧠 TRUSTLLM</h1>
             <p>Developed by Roshan S. Surjuse</p>
             <h2>ABOUT PROJECT</h2>
-            <span>RESEARCH PROJECT Â· M.SC. COMPUTER SCIENCE</span>
+            <span>RESEARCH PROJECT · M.SC. COMPUTER SCIENCE</span>
         </div>
 
         <h2 class="about-title">
@@ -470,7 +470,7 @@ def about_page():
         <div class="guide-card">
                     <span>UNDER THE GUIDANCE OF</span>
                     <h2>Prof. Dr. A. M. Sote</h2>
-                    <p>Head of Department Â· Computer Science</p>
+                    <p>Head of Department · Computer Science</p>
                     <hr>
                     <span>UNDER THE CO-GUIDANCE OF</span>
                     <h2>Lect. M. Wankhade</h2>
@@ -484,7 +484,7 @@ def about_page():
         </p>
 
         <div class="about-card">
-            <h3>âš™ï¸ Core Technologies</h3>
+            <h3>⚙️ Core Technologies</h3>
             <div class="tech-list">
                 <span>Python</span><span>Streamlit</span>
                 <span>NLP</span><span>TF-IDF</span>
@@ -493,23 +493,23 @@ def about_page():
         </div>
 
         <div class="about-card">
-            <h3>ðŸŽ¯ Key Objectives</h3>
-            <p>âœ“ Claim-level hallucination detection</p>
-            <p>âœ“ Evidence-based verification</p>
-            <p>âœ“ Supported, Contradicted and Not Enough Evidence classification</p>
-            <p>âœ“ LLM response reliability assessment</p>
+            <h3>🎯 Key Objectives</h3>
+            <p>✓ Claim-level hallucination detection</p>
+            <p>✓ Evidence-based verification</p>
+            <p>✓ Supported, Contradicted and Not Enough Evidence classification</p>
+            <p>✓ LLM response reliability assessment</p>
         </div>
 
         <div class="about-card">
-            <h3>ðŸ”¬ Research Methods</h3>
-            <p>â€¢ TF-IDF lexical similarity baseline</p>
-            <p>â€¢ Transformer Natural Language Inference</p>
-            <p>â€¢ Claim-level evidence assessment</p>
-            <p>â€¢ Reliability analysis</p>
+            <h3>🔬 Research Methods</h3>
+            <p>• TF-IDF lexical similarity baseline</p>
+            <p>• Transformer Natural Language Inference</p>
+            <p>• Claim-level evidence assessment</p>
+            <p>• Reliability analysis</p>
         </div>
 
         <div class="about-card">
-            <h3>ðŸ“Š Research Evaluation</h3>
+            <h3>📊 Research Evaluation</h3>
             <div class="tech-list">
                 <span>Precision</span><span>Recall</span>
                 <span>F1-score</span><span>Confusion Matrix</span>
@@ -518,7 +518,7 @@ def about_page():
         </div>
 
         <div class="about-card">
-            <h3>âš ï¸ Limitations</h3>
+            <h3>⚠️ Limitations</h3>
             <p>TF-IDF similarity cannot establish factual truth.
             NLI predictions are not guarantees of correctness.
             Experimental evaluation requires labelled datasets.</p>
@@ -527,7 +527,7 @@ def about_page():
 
 
         <div class="about-footer">
-            ANALYZE Â· VERIFY Â· ASSESS RELIABILITY
+            ANALYZE · VERIFY · ASSESS RELIABILITY
         </div>
         """, unsafe_allow_html=True)
 
@@ -538,7 +538,7 @@ def main_app():
     user_id = st.session_state.user_id
 
     with st.sidebar:
-        st.markdown("## ðŸ›¡ï¸ TrustLLM")
+        st.markdown("## 🛡️ TrustLLM")
         st.caption("AI RESEARCH PLATFORM")
         st.divider()
 
@@ -623,7 +623,7 @@ def main_app():
         st.divider()
 
         with st.container(border=True):
-            st.markdown("## ðŸ§  AI Analysis Center")
+            st.markdown("## 🧠 AI Analysis Center")
             st.caption("RESEARCH WORKSPACE")
 
             st.write(
@@ -631,7 +631,7 @@ def main_app():
                 "detect hallucinations."
             )
 
-            st.markdown("ðŸ”¹ TF-IDF  |  ðŸ”¹ NLI Analysis")
+            st.markdown("🔹 TF-IDF  |  🔹 NLI Analysis")
 
             if st.button("ðŸš€ START NEW ANALYSIS", type="primary"):
                 st.session_state.open_analysis = True
