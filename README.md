@@ -1,4 +1,4 @@
-# TrustLLM – M.Sc. Computer Science Project
+﻿# TrustLLM â€“ M.Sc. Computer Science Project
 
 **Title:** Design and Development of an NLP-Based Framework for Hallucination Detection and Reliability Assessment in Large Language Models.
 
@@ -35,3 +35,4 @@ TF-IDF similarity is not proof of factual correctness. Transformer NLI outputs a
 
 ## Suggested evaluation
 Use a labelled factuality/NLI dataset; split train/validation/test without leakage; compare TF-IDF baseline and NLI model; report class-wise precision/recall/F1, confusion matrix, inference time, and limitations. Record model version, dataset version, hardware and random seed.
+
