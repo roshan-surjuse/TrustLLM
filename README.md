@@ -1,77 +1,68 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:172554,70:312E81,100:2563EB&height=230&section=header&text=🛡️%20TRUSTLLM&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=HALLUCINATION%20DETECTION%20%7C%20AI%20RELIABILITY&descAlignY=60&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1020,35:172554,70:312E81,100:2563EB\&height=230\&section=header\&text=🛡️%20TRUSTLLM\&fontSize=68\&fontColor=FFFFFF\&fontAlignY=38\&desc=HALLUCINATION%20DETECTION%20%7C%20AI%20RELIABILITY\&descAlignY=60\&descSize=17\&animation=fadeIn)" width="100%" alt="TrustLLM animated banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:172554,70:312E81,100:2563EB&height=230&section=header&text=🛡️%20TRUSTLLM&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=HALLUCINATION%20DETECTION%20%7C%20AI%20RELIABILITY&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="TrustLLM animated banner">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2500&pause=900&color=60A5FA&center=true&vCenter=true&width=800&height=55&lines=DETECT.+EVALUATE.+IMPROVE.;BUILDING+TRUST+IN+AI.;EVIDENCE-BASED+AI+RELIABILITY](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=26\&duration=2500\&pause=900\&color=60A5FA\&center=true\&vCenter=true\&width=800\&height=55\&lines=DETECT.+EVALUATE.+IMPROVE.;BUILDING+TRUST+IN+AI.;EVIDENCE-BASED+AI+RELIABILITY)." alt="Animated tagline">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2500&pause=900&color=60A5FA&center=true&vCenter=true&width=800&height=55&lines=DETECT.+EVALUATE.+IMPROVE.;BUILDING+TRUST+IN+AI.;EVIDENCE-BASED+AI+RELIABILITY." alt="Animated tagline">
 
 # 🛡️ TRUSTLLM
 
-### HALLUCINATION DETECTION & RELIABILITY ASSESSMENT
+**HALLUCINATION DETECTION & RELIABILITY ASSESSMENT**
 
-**Building Trust. Evaluating Intelligence. Improving AI Reliability.**
+Building Trust. Evaluating Intelligence. Improving AI Reliability.
 
-\<img src="[https://img.shields.io/badge/PYTHON-1E40AF?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-1E40AF?style=for-the-badge\&logo=python\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/STREAMLIT-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/STREAMLIT-7C3AED?style=for-the-badge\&logo=streamlit\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/NLP-312E81?style=for-the-badge](https://img.shields.io/badge/NLP-312E81?style=for-the-badge)">
-\<img src="[https://img.shields.io/badge/TRANSFORMERS-4338CA?style=for-the-badge&logo=huggingface&logoColor=white](https://img.shields.io/badge/TRANSFORMERS-4338CA?style=for-the-badge\&logo=huggingface\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/PYTORCH-1D4ED8?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PYTORCH-1D4ED8?style=for-the-badge\&logo=pytorch\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/SQLITE-2563EB?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLITE-2563EB?style=for-the-badge\&logo=sqlite\&logoColor=white)">
+<img src="https://img.shields.io/badge/PYTHON-1E40AF?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/STREAMLIT-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white">
+<img src="https://img.shields.io/badge/NLP-312E81?style=for-the-badge">
+<img src="https://img.shields.io/badge/TRANSFORMERS-4338CA?style=for-the-badge&logo=huggingface&logoColor=white">
+<img src="https://img.shields.io/badge/PYTORCH-1D4ED8?style=for-the-badge&logo=pytorch&logoColor=white">
+<img src="https://img.shields.io/badge/SQLITE-2563EB?style=for-the-badge&logo=sqlite&logoColor=white">
 
-\<br>\<br>
+<br><br>
 
-\<a href="[https://trustllm.streamlit.app/](https://trustllm.streamlit.app/)">
-\<img src="[https://img.shields.io/badge/LAUNCH_LIVE_APPLICATION-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LAUNCH_LIVE_APPLICATION-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)">
-\</a>
-\<a href="[https://github.com/roshan-surjuse/TrustLLM](https://github.com/roshan-surjuse/TrustLLM)">
-\<img src="[https://img.shields.io/badge/EXPLORE_SOURCE_CODE-312E81?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_SOURCE_CODE-312E81?style=for-the-badge\&logo=github\&logoColor=white)">
-\</a>
+<a href="https://trustllm.streamlit.app/"><img src="https://img.shields.io/badge/LAUNCH_LIVE_APPLICATION-2563EB?style=for-the-badge&logo=streamlit&logoColor=white"></a>
+<a href="https://github.com/roshan-surjuse/TrustLLM"><img src="https://img.shields.io/badge/EXPLORE_SOURCE_CODE-312E81?style=for-the-badge&logo=github&logoColor=white"></a>
 
 **EVIDENCE. INTELLIGENCE. RELIABILITY.**
 
-\</div>
+</div>
 
----
+<div align="center">
 
-\<div align="center">
+**INTELLIGENCE NEEDS EVIDENCE.**
 
-## INTELLIGENCE NEEDS EVIDENCE.
+An NLP-based framework for claim-level hallucination detection and reliability assessment in Large Language Models.
 
-*An NLP-based framework for claim-level hallucination detection and reliability assessment in Large Language Models.*
-
-\</div>
+</div>
 
 ## 01. PROJECT OVERVIEW
 
-Large Language Models (LLMs) have transformed the way people access and generate information. However, these models can sometimes produce information that sounds convincing but is factually incorrect, unsupported, or inconsistent with available evidence.
+Large Language Models (LLMs) can sometimes generate convincing but factually incorrect or unsupported information. This problem is commonly known as AI Hallucination.
 
-This problem is commonly known as **AI Hallucination**.
-
-**TrustLLM** is an experimental NLP-based framework designed to evaluate AI-generated claims against reference evidence.
+TrustLLM is an experimental NLP-based framework designed to evaluate AI-generated claims against reference evidence.
 
 It uses Transformer-Based Natural Language Inference (NLI) to assess semantic relationships between claims and evidence, alongside a TF-IDF similarity baseline for lexical comparison.
 
-### The Problem
-
+**The Problem**
 - AI-generated statements may contain factual inaccuracies.
 - Fluent responses do not guarantee factual correctness.
-- Claims may contradict the supplied reference evidence.
-- Insufficient evidence can make reliable verification difficult.
+- Claims may contradict supplied reference evidence.
+- Insufficient evidence makes reliable verification difficult.
 
-### Our Approach
+**Our Approach**
 
-TrustLLM evaluates individual claims and classifies their relationship with the available evidence to support a more transparent assessment of AI-generated information.
+TrustLLM evaluates individual claims and classifies their relationship with available evidence to support transparent assessment of AI-generated information.
 
 ## 02. APPLICATION PREVIEW
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://trustllm.streamlit.app/](https://trustllm.streamlit.app/)"> \<img src="[https://img.shields.io/badge/OPEN_TRUSTLLM_LIVE-TRY_APPLICATION-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/OPEN_TRUSTLLM_LIVE-TRY_APPLICATION-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)"> \</a>
+<a href="https://trustllm.streamlit.app/"><img src="https://img.shields.io/badge/OPEN_TRUSTLLM_LIVE-TRY_APPLICATION-2563EB?style=for-the-badge&logo=streamlit&logoColor=white"></a>
 
-\</div>
+</div>
 
-### Interface Screenshots
+**Interface Screenshots**
 
-To display actual application screenshots, add these image files to the repository:
+Add actual application screenshots to the `screenshots/` folder:
 
 ```text
 screenshots/
@@ -81,36 +72,29 @@ screenshots/
 └── history.png
 ```
 
-After adding them, use:
+After adding the images, display them using:
 
-\<div align="center">
-
-| APPLICATION DASHBOARD | CLAIM ANALYSIS |
-| --------------------- | -------------- |
-|                       |                |
-
-| NLI EVALUATION | ANALYSIS HISTORY |
-| -------------- | ---------------- |
-|                |                  |
-
-\</div>
-
-*The screenshot gallery will display once the corresponding image files are added.*
+```markdown
+![Dashboard](screenshots/dashboard.png)
+![Claim Analysis](screenshots/analysis.png)
+![NLI Results](screenshots/nli-results.png)
+![Analysis History](screenshots/history.png)
+```
 
 ## 03. KEY FEATURES
 
-| FEATURE                 | DESCRIPTION                                                |
-| ----------------------- | ---------------------------------------------------------- |
-| Claim-Level Evaluation  | Evaluates individual statements against reference evidence |
-| Transformer-Based NLI   | Uses semantic inference to assess evidence relationships   |
-| Supported Detection     | Identifies claims supported by evidence                    |
-| Contradiction Detection | Identifies claims conflicting with evidence                |
-| Insufficient Evidence   | Identifies claims without adequate evidence                |
-| TF-IDF Baseline         | Provides lexical similarity comparison                     |
-| Interactive Dashboard   | Presents analysis results in a visual interface            |
-| User Authentication     | Provides login functionality                               |
-| Analysis History        | Stores previous analysis records                           |
-| CSV Export              | Enables analysis result export                             |
+| FEATURE | DESCRIPTION |
+|---|---|
+| Claim-Level Evaluation | Evaluates individual claims against reference evidence |
+| Transformer-Based NLI | Assesses semantic relationships between claims and evidence |
+| Supported Detection | Identifies claims supported by evidence |
+| Contradiction Detection | Identifies claims conflicting with evidence |
+| Insufficient Evidence | Identifies claims without adequate evidence |
+| TF-IDF Baseline | Provides lexical similarity comparison |
+| Interactive Dashboard | Presents analysis results visually |
+| User Authentication | Provides login functionality |
+| Analysis History | Stores previous analysis records |
+| CSV Export | Enables analysis result export |
 
 ## 04. SYSTEM ARCHITECTURE
 
@@ -118,103 +102,87 @@ The TrustLLM pipeline follows an evidence-based evaluation process.
 
 ```mermaid
 flowchart TD
-    A["AI-Generated Response"] --> B["Claim Evaluation"]
-    B --> C["Individual Claims"]
-    C --> D["Reference Evidence"]
-    D --> E["Evidence Processing"]
-
-    E --> F["Transformer-Based NLI"]
+    A["AI-Generated Claims"] --> B["Claim Evaluation"]
+    C["Reference Evidence"] --> D["Evidence Processing"]
+    B --> E["Claim-Evidence Pair"]
+    D --> E
+    E --> F["Transformer NLI Model"]
     E --> G["TF-IDF Similarity"]
-
-    F --> H["Semantic Classification"]
-    G --> I["Lexical Similarity Score"]
-
-    H --> J["Evaluation Results"]
-    I --> J
-
-    J --> K["Dashboard"]
-    J --> L["Analysis History"]
-    J --> M["CSV Export"]
+    F --> H["Evaluation Results"]
+    G --> H
+    H --> I["Dashboard & Analysis History"]
 ```
 
 ## 05. NATURAL LANGUAGE INFERENCE
 
-### Transformer Model
+**Transformer Model**
 
-**Model:** `cross-encoder/nli-deberta-v3-small`
+`cross-encoder/nli-deberta-v3-small`
 
 TrustLLM uses a pretrained Natural Language Inference model to evaluate the semantic relationship between a claim and its reference evidence.
 
-### Classification Categories
+**Classification Categories**
 
-| CLASSIFICATION      | MEANING                                       |
-| ------------------- | --------------------------------------------- |
-| SUPPORTED           | Evidence entails the claim                    |
-| CONTRADICTED        | Evidence conflicts with the claim             |
+| CLASSIFICATION | MEANING |
+|---|---|
+| SUPPORTED | Evidence entails the claim |
+| CONTRADICTED | Evidence conflicts with the claim |
 | NOT ENOUGH EVIDENCE | Evidence does not establish either conclusion |
 
-### Why NLI?
+**Why NLI?**
 
-Unlike simple word matching, NLI evaluates semantic relationships between text pairs.
+Unlike simple word matching, NLI evaluates semantic relationships between text pairs. This makes it useful for assessing whether supplied evidence supports or contradicts a claim.
 
-This makes it useful for assessing whether supplied evidence supports or contradicts a particular claim.
-
-### TF-IDF Similarity Baseline
+**TF-IDF Similarity Baseline**
 
 TF-IDF (Term Frequency–Inverse Document Frequency) measures lexical similarity between a claim and reference evidence.
 
 It provides a comparison baseline but does not independently establish factual correctness.
 
-**Important:** TF-IDF similarity and NLI classification represent different evaluation approaches and should not be interpreted as equivalent measures.
+**Important:** TF-IDF similarity and NLI classification are different evaluation approaches and should not be interpreted as equivalent measures.
 
 ## 06. SAMPLE EVALUATION
 
-### AI-Generated Claims
+**AI-Generated Claims**
 
-```text
 1. The Earth revolves around the Sun.
 2. The Sun is a star.
 3. The Moon is larger than the Earth.
-```
 
-### Reference Evidence
+**Reference Evidence**
 
-```text
-The Earth revolves around the Sun.
+- The Earth revolves around the Sun.
+- The Sun is a star at the center of the Solar System.
+- The Moon is Earth's natural satellite and is smaller than Earth.
 
-The Sun is a star at the center of the Solar System.
+**Illustrative Results**
 
-The Moon is Earth's natural satellite and is smaller than Earth.
-```
-
-### Illustrative Results
-
-| CLAIM                             | EXPECTED CLASSIFICATION |
-| --------------------------------- | ----------------------- |
-| Earth revolves around the Sun     | Supported               |
-| The Sun is a star                 | Supported               |
-| The Moon is larger than the Earth | Contradicted            |
+| CLAIM | EXPECTED CLASSIFICATION |
+|---|---|
+| Earth revolves around the Sun | Supported |
+| The Sun is a star | Supported |
+| The Moon is larger than the Earth | Contradicted |
 
 *This is an illustrative example, not a benchmark performance result.*
 
 ## 07. TECHNOLOGY STACK
 
-| TECHNOLOGY                | PURPOSE                     |
-| ------------------------- | --------------------------- |
-| Python                    | Core programming language   |
-| Streamlit                 | Interactive web application |
-| Hugging Face Transformers | Pretrained NLP models       |
-| DeBERTa                   | Natural Language Inference  |
-| Scikit-learn              | TF-IDF similarity           |
-| PyTorch                   | Deep learning framework     |
-| Pandas                    | Data processing             |
-| SQLite                    | Analysis history storage    |
+| TECHNOLOGY | PURPOSE |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive web application |
+| Hugging Face Transformers | Pretrained NLP models |
+| DeBERTa | Natural Language Inference |
+| Scikit-learn | TF-IDF similarity |
+| PyTorch | Deep learning framework |
+| Pandas | Data processing |
+| SQLite | Analysis history storage |
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=python,pytorch,sklearn,sqlite,git,github](https://skillicons.dev/icons?i=python,pytorch,sklearn,sqlite,git,github)" alt="Technology icons">
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,sqlite,git,github" alt="Technology icons">
 
-\</div>
+</div>
 
 ## 08. PROJECT WORKFLOW
 
@@ -229,43 +197,42 @@ The Moon is Earth's natural satellite and is smaller than Earth.
 
 ## 09. INSTALLATION & EXECUTION
 
-### Prerequisites
-
+**Prerequisites**
 - Python 3.x
 - pip package manager
 - Internet connection for downloading dependencies and the pretrained NLI model
 
-### Step 1 — Clone Repository
+**Step 1 — Clone Repository**
 
 ```bash
 git clone https://github.com/roshan-surjuse/TrustLLM.git
 ```
 
-### Step 2 — Open Project Directory
+**Step 2 — Open Project Directory**
 
 ```bash
 cd TrustLLM
 ```
 
-### Step 3 — Create Virtual Environment
+**Step 3 — Create Virtual Environment**
 
 ```bash
 python -m venv venv
 ```
 
-### Step 4 — Activate Environment (Windows)
+**Step 4 — Activate Environment (Windows)**
 
-```powershell
+```bash
 venv\Scripts\activate
 ```
 
-### Step 5 — Install Requirements
+**Step 5 — Install Requirements**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 6 — Start Application
+**Step 6 — Start Application**
 
 ```bash
 streamlit run app.py
@@ -273,9 +240,7 @@ streamlit run app.py
 
 Open your browser:
 
-```text
-http://localhost:8501
-```
+`http://localhost:8501`
 
 ## 10. SECURITY & DATA HANDLING
 
@@ -286,12 +251,12 @@ http://localhost:8501
 
 ## 11. RESEARCH OBJECTIVES
 
-1. Study hallucination challenges in Large Language Models.
-2. Evaluate individual AI-generated claims against reference evidence.
-3. Apply Transformer-Based Natural Language Inference.
-4. Compare semantic inference with lexical similarity.
-5. Investigate the reliability of evidence-based claim evaluation.
-6. Develop an interactive framework for hallucination assessment.
+- Study hallucination challenges in Large Language Models.
+- Evaluate individual AI-generated claims against reference evidence.
+- Apply Transformer-Based Natural Language Inference.
+- Compare semantic inference with lexical similarity.
+- Investigate the reliability of evidence-based claim evaluation.
+- Develop an interactive framework for hallucination assessment.
 
 ## 12. LIMITATIONS
 
@@ -318,40 +283,36 @@ Potential research extensions include:
 
 ## 14. PROJECT INFORMATION
 
-\<div align="center">
+<div align="center">
 
-| DETAIL           | INFORMATION                   |
-| ---------------- | ----------------------------- |
-| Project Name     | TrustLLM                      |
-| Project Area     | Artificial Intelligence & NLP |
-| Research Focus   | Hallucination Detection       |
-| Primary Method   | Natural Language Inference    |
-| Secondary Method | TF-IDF Similarity             |
-| Degree           | M.Sc. Computer Science        |
-| Author           | Roshan Surjuse                |
+| DETAIL | INFORMATION |
+|---|---|
+| Project Name | TrustLLM |
+| Project Area | Artificial Intelligence & NLP |
+| Research Focus | Hallucination Detection |
+| Primary Method | Natural Language Inference |
+| Secondary Method | TF-IDF Similarity |
+| Degree | M.Sc. Computer Science |
+| Author | Roshan Surjuse |
 
-\</div>
+</div>
 
 ## 15. CONNECT WITH THE PROJECT
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://trustllm.streamlit.app/](https://trustllm.streamlit.app/)">
-\<img src="[https://img.shields.io/badge/LIVE_APPLICATION-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_APPLICATION-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)">
-\</a>
+<a href="https://trustllm.streamlit.app/"><img src="https://img.shields.io/badge/LIVE_APPLICATION-2563EB?style=for-the-badge&logo=streamlit&logoColor=white"></a>
 
-\<a href="[https://github.com/roshan-surjuse/TrustLLM](https://github.com/roshan-surjuse/TrustLLM)">
-\<img src="[https://img.shields.io/badge/GITHUB_REPOSITORY-312E81?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB_REPOSITORY-312E81?style=for-the-badge\&logo=github\&logoColor=white)">
-\</a>
+<a href="https://github.com/roshan-surjuse/TrustLLM"><img src="https://img.shields.io/badge/GITHUB_REPOSITORY-312E81?style=for-the-badge&logo=github&logoColor=white"></a>
 
-\<br>\<br>
+<br><br>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:172554,70:312E81,100:2563EB&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1020,35:172554,70:312E81,100:2563EB\&height=140\&section=footer)" width="100%" alt="TrustLLM footer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:172554,70:312E81,100:2563EB&height=140&section=footer" width="100%" alt="TrustLLM footer">
 
-### 🛡️ TRUSTLLM
+**🛡️ TRUSTLLM**
 
 **DETECT. EVALUATE. IMPROVE.**
 
-*Towards more transparent and evidence-based AI reliability assessment.*
+Towards more transparent and evidence-based AI reliability assessment.
 
-\</div>
+</div>
