@@ -2,250 +2,290 @@
 
 ### Hallucination Detection & Reliability Assessment
 
-**Building Trust. Evaluating Intelligence. Improving AI Reliability.**
+**An NLP-Based Framework for Evaluating the Reliability of AI-Generated Information**
 
 <p align="center">
-  <a href="https://trustllm.streamlit.app/"><strong>🚀 LIVE APPLICATION</strong></a>
-  &nbsp; | &nbsp;
+  <a href="https://trustllm.streamlit.app/"><strong>LIVE DEMO</strong></a>
+  &nbsp; • &nbsp;
   <a href="https://github.com/roshan-surjuse/TrustLLM"><strong>GITHUB REPOSITORY</strong></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Streamlit-Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/NLP-Research-7C3AED?style=for-the-badge" alt="NLP Research">
+  <img src="https://img.shields.io/badge/NLP-Research-7C3AED?style=for-the-badge" alt="NLP">
   <img src="https://img.shields.io/badge/AI-Reliability-0891B2?style=for-the-badge" alt="AI Reliability">
 </p>
 
 ---
 
-## 01. Overview
+## 01 | Introduction
 
-Large Language Models (LLMs) have transformed how people generate and consume information. However, they can also produce statements that appear convincing but are unsupported or factually inconsistent.
+Large Language Models can generate fluent, convincing responses while still producing inaccurate, unsupported, or contradictory information.
 
-This challenge is known as **AI Hallucination**.
+This problem is commonly known as **AI Hallucination**.
 
-**TrustLLM** is an NLP-based framework designed to evaluate individual claims in AI-generated responses against user-provided reference evidence.
+**TrustLLM** is an NLP-based research framework designed to assess claims in AI-generated responses using reference evidence.
 
-Rather than treating an entire response as a single unit, TrustLLM performs claim-level analysis using two complementary approaches:
+Instead of evaluating an entire response as one unit, TrustLLM examines individual claims and applies Natural Language Inference (NLI) to identify whether the supplied evidence supports, contradicts, or fails to establish a claim.
 
-- **Transformer-Based Natural Language Inference (NLI):** Evaluates whether evidence supports, contradicts, or provides insufficient information about a claim.
-- **TF-IDF Similarity Baseline:** Measures lexical similarity between claims and reference evidence.
+The framework also includes a TF-IDF similarity baseline to provide a separate lexical comparison.
 
-The goal is to make AI-generated information easier to evaluate, interpret, and review.
+## 02 | Application Preview
 
-## 02. Core Capabilities
+Explore the live application:
 
-| Capability | Description |
+<p align="center">
+  <a href="https://trustllm.streamlit.app/">
+    <img src="https://img.shields.io/badge/OPEN-TRUSTLLM%20APPLICATION-5B5FEF?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open TrustLLM">
+  </a>
+</p>
+
+### Screenshots
+
+Add the actual application screenshots to the repository's `screenshots/` folder.
+
+| Dashboard | Claim Analysis |
 |---|---|
-| Claim-Level Analysis | Evaluates individual statements from AI-generated responses |
-| Transformer NLI | Classifies claims against reference evidence |
-| Contradiction Detection | Identifies claims that conflict with supplied evidence |
-| Evidence Assessment | Identifies claims without sufficient supporting evidence |
-| TF-IDF Baseline | Provides lexical similarity measurements |
-| User Authentication | Provides individual user login |
-| Analysis History | Maintains previous analysis records |
-| Interactive Dashboard | Presents analysis results in a structured interface |
+| `screenshots/dashboard.png` | `screenshots/analysis.png` |
+| Add dashboard screenshot | Add analysis screenshot |
+
+| NLI Results | Analysis History |
+|---|---|
+| `screenshots/nli-results.png` | `screenshots/history.png` |
+| Add NLI results screenshot | Add history screenshot |
+
+Once the image files are uploaded, replace this table with:
+
+```markdown
+<p align="center">
+  <img src="screenshots/dashboard.png" width="48%" alt="TrustLLM Dashboard">
+  <img src="screenshots/analysis.png" width="48%" alt="Claim Analysis">
+</p>
+
+<p align="center">
+  <img src="screenshots/nli-results.png" width="48%" alt="NLI Results">
+  <img src="screenshots/history.png" width="48%" alt="Analysis History">
+</p>
+```
+
+## 03 | Key Features
+
+| Feature | Description |
+|---|---|
+| Claim-Level Evaluation | Examines individual statements in generated responses |
+| Transformer-Based NLI | Evaluates claims against reference evidence |
+| Hallucination Assessment | Identifies supported, contradicted, and uncertain claims |
+| Evidence-Based Analysis | Uses user-provided reference text |
+| TF-IDF Baseline | Measures lexical similarity between claims and evidence |
+| Interactive Dashboard | Displays analysis outcomes in a structured interface |
+| User Authentication | Provides individual login functionality |
+| Analysis History | Stores previous analysis records |
 | CSV Export | Supports exporting analysis results |
 
-## 03. Research Methodology
+## 04 | How TrustLLM Works
 
-TrustLLM uses two complementary approaches.
+The framework follows an evidence-based evaluation workflow.
 
-### A. Transformer-Based Natural Language Inference
+```text
+        AI-GENERATED RESPONSE
+                  |
+                  v
+           CLAIM EXTRACTION
+                  |
+                  v
+          INDIVIDUAL CLAIMS
+                  |
+                  v
+          REFERENCE EVIDENCE
+                  |
+           +------+------+
+           |             |
+           v             v
+       NLI MODEL      TF-IDF
+           |          BASELINE
+           v             v
+      NLI VERDICT    SIMILARITY
+           |             |
+           +------+------+
+                  |
+                  v
+           FINAL ANALYSIS
+                  |
+                  v
+          HISTORY & EXPORT
+```
 
-The primary analysis uses the pretrained model:
+## 05 | Research Methodology
+
+### A. Natural Language Inference (NLI)
+
+TrustLLM uses the pretrained transformer model:
 
 `cross-encoder/nli-deberta-v3-small`
 
-Each extracted claim is evaluated against the supplied reference evidence.
+The model evaluates the relationship between a claim and its reference evidence.
 
-The model produces three classifications:
-
-| Classification | NLI Category | Interpretation |
+| Result | NLI Classification | Meaning |
 |---|---|---|
 | Supported | Entailment | Evidence supports the claim |
 | Contradicted | Contradiction | Evidence conflicts with the claim |
-| Not Enough Evidence | Neutral | Evidence does not establish support or contradiction |
+| Not Enough Evidence | Neutral | Evidence is insufficient to establish either conclusion |
 
 ### B. TF-IDF Similarity Baseline
 
-TF-IDF provides a lexical similarity comparison between a claim and reference evidence.
+The TF-IDF approach calculates lexical similarity between a claim and reference evidence.
 
-It helps examine textual overlap but does not independently establish whether a claim is factually correct.
+It provides a useful baseline for textual comparison, but similarity alone cannot establish factual correctness.
 
-Keeping these approaches separate allows the framework to distinguish semantic inference from lexical similarity.
+**Research distinction:** NLI evaluates semantic relationships, while TF-IDF measures lexical similarity. They should not be treated as interchangeable verification methods.
 
-## 04. System Workflow
+## 06 | Example Evaluation
+
+**Generated response:**
 
 ```text
-           AI-GENERATED RESPONSE
-                     |
-                     v
-              CLAIM EXTRACTION
-                     |
-                     v
-              INDIVIDUAL CLAIMS
-                     |
-                     v
-              REFERENCE EVIDENCE
-                     |
-              +------+------+
-              |             |
-              v             v
-        TRANSFORMER NLI   TF-IDF
-              |          BASELINE
-              v             v
-         NLI VERDICTS   SIMILARITY
-              |             |
-              +------+------+
-                     |
-                     v
-              ANALYSIS RESULTS
-                     |
-                     v
-              HISTORY & EXPORT
+1. The Earth revolves around the Sun.
+2. The Sun is a star.
+3. The Moon is larger than the Earth.
 ```
 
-## 05. Technology Stack
+**Reference evidence:**
 
-| Layer | Technology |
+```text
+Earth revolves around the Sun.
+
+The Sun is a star at the center of the Solar System.
+
+The Moon is Earth's natural satellite and is smaller than Earth.
+```
+
+**Illustrative NLI evaluation:**
+
+| Claim | Expected classification |
+|---|---|
+| Earth revolves around the Sun | Supported |
+| The Sun is a star | Supported |
+| The Moon is larger than the Earth | Contradicted |
+
+The result depends on the supplied evidence and model prediction. This example illustrates the evaluation process, not a universal guarantee of correctness.
+
+## 07 | Technology Stack
+
+| Component | Technology |
 |---|---|
 | Programming Language | Python |
-| Web Application | Streamlit |
-| Natural Language Processing | Hugging Face Transformers |
-| NLI Model | DeBERTa |
+| Web Framework | Streamlit |
+| NLP Framework | Hugging Face Transformers |
+| NLI Architecture | DeBERTa |
 | Machine Learning | Scikit-learn |
 | Deep Learning | PyTorch |
 | Data Processing | Pandas |
 | Database | SQLite |
 
-## 06. Example Evaluation
+## 08 | Getting Started
 
-### Generated Response
-
-```text
-The Earth revolves around the Sun.
-The Sun is a star.
-The Moon is larger than the Earth.
-```
-
-### Reference Evidence
-
-```text
-Earth revolves around the Sun and completes one orbit
-in approximately 365 days.
-
-The Sun is a star at the center of the Solar System.
-
-The Moon is Earth's natural satellite and is smaller
-than Earth.
-```
-
-### Transformer NLI Results
-
-| Claim | Classification |
-|---|---|
-| Earth revolves around the Sun. | 🟢 Supported |
-| The Sun is a star. | 🟢 Supported |
-| The Moon is larger than the Earth. | 🔴 Contradicted |
-
-This example demonstrates how individual claims within the same generated response can receive different classifications based on reference evidence.
-
-## 07. Installation & Execution
-
-### Prerequisites
+### Requirements
 
 - Python 3.x
-- pip
+- pip package manager
 - Internet connection for initial model download
 
-### Step 1. Clone the Repository
+### Installation
+
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/roshan-surjuse/TrustLLM.git
 ```
 
-### Step 2. Navigate to the Project
+**2. Open the project directory**
 
 ```bash
 cd TrustLLM
 ```
 
-### Step 3. Create a Virtual Environment
+**3. Create a virtual environment**
 
 ```bash
 python -m venv venv
 ```
 
-### Step 4. Activate the Environment (Windows)
+**4. Activate the environment (Windows)**
 
 ```powershell
 venv\Scripts\activate
 ```
 
-### Step 5. Install Dependencies
+**5. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 6. Run TrustLLM
+**6. Launch the application**
 
 ```bash
 streamlit run app.py
 ```
 
-Open the application in your browser:
+Open the application at:
 
 `http://localhost:8501`
 
-**Note:** The Transformer model may need to be downloaded during its first use.
+**Note:** The NLI model may download automatically when it is used for the first time.
 
-## 08. Research Objectives
+## 09 | Research Objectives
 
-1. Investigate hallucinations in AI-generated responses.
-2. Evaluate individual claims against reference evidence.
-3. Apply Natural Language Inference for semantic evidence assessment.
-4. Compare transformer-based inference with lexical similarity.
-5. Develop an interactive framework for AI reliability assessment.
+1. Study hallucination challenges in Large Language Models.
+2. Evaluate individual AI-generated claims against reference evidence.
+3. Apply transformer-based Natural Language Inference.
+4. Compare semantic inference with lexical similarity.
+5. Develop an interactive framework for reliability assessment.
 
-## 09. Limitations & Research Considerations
+## 10 | Limitations
 
-TrustLLM is an experimental research framework, not a guarantee of factual correctness.
+TrustLLM is an experimental research framework. It does not guarantee that every claim is factually correct.
 
-- Classification quality depends on the quality and completeness of reference evidence.
-- Transformer predictions can contain errors.
-- TF-IDF similarity should not be interpreted as factual verification.
-- Ambiguous and domain-specific claims may require additional context.
-- Human review remains necessary for high-impact decisions.
+- Results depend on the quality and completeness of reference evidence.
+- Transformer models can produce incorrect classifications.
+- TF-IDF similarity is not factual verification.
+- Ambiguous statements may require additional context.
+- Human review remains important, especially for high-impact decisions.
 
-## 10. Future Research Directions
+## 11 | Future Scope
 
-- Benchmark evaluation using established hallucination datasets.
-- Comparison of multiple NLI architectures.
-- Precision, recall, F1-score, and confusion matrix analysis.
-- Improved claim extraction and evidence retrieval.
-- Domain-specific reliability assessment.
-- Explainable AI techniques for claim-level decisions.
+- Evaluation using established hallucination benchmarks.
+- Comparison of multiple NLI models.
+- Precision, Recall, F1-score and confusion matrix analysis.
+- Improved claim extraction.
+- Automated evidence retrieval.
+- Explainable AI for claim-level predictions.
+- Domain-specific reliability evaluation.
 
-## 11. Project Information
+## 12 | Project Information
 
 | Detail | Information |
 |---|---|
-| Project | TrustLLM |
+| Project Name | TrustLLM |
 | Research Area | Artificial Intelligence & NLP |
-| Focus | Hallucination Detection |
-| Application | AI Reliability Assessment |
+| Research Focus | Hallucination Detection |
+| Application | Reliability Assessment |
 | Degree | M.Sc. Computer Science |
 | Author | Roshan Surjuse |
+
+## 13 | Repository
+
+**GitHub:** https://github.com/roshan-surjuse/TrustLLM
+
+**Live Application:** https://trustllm.streamlit.app/
 
 ---
 
 <p align="center">
   <strong>TRUSTLLM</strong>
   <br>
-  Evaluating AI-generated information through evidence-based analysis.
+  Evidence-Based Evaluation of AI-Generated Information
   <br><br>
-  <a href="https://trustllm.streamlit.app/">Explore the Live Application →</a>
+  <a href="https://trustllm.streamlit.app/">Explore the Live Application</a>
 </p>
