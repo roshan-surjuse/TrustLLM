@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:172554,70:312E81,100:2563EB&height=230&section=header&text=🛡️%20TRUSTLLM&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=HALLUCINATION%20DETECTION%20%7C%20AI%20RELIABILITY&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="TrustLLM animated banner">
 
@@ -60,26 +61,25 @@ TrustLLM evaluates individual claims and classifies their relationship with avai
 
 </div>
 
-**Interface Screenshots**
+### 1. Create Account
 
-Add actual application screenshots to the `screenshots/` folder:
+![Create Account](screenshots/create-account.webp)
 
-```text
-screenshots/
-├── dashboard.png
-├── analysis.png
-├── nli-results.png
-└── history.png
-```
+### 2. Dashboard
 
-After adding the images, display them using:
+![Dashboard](screenshots/dashboard.webp)
 
-```markdown
-![Dashboard](screenshots/dashboard.png)
-![Claim Analysis](screenshots/analysis.png)
-![NLI Results](screenshots/nli-results.png)
-![Analysis History](screenshots/history.png)
-```
+### 3. Analysis History
+
+![Analysis History](screenshots/history.webp)
+
+### 4. Login
+
+![Login](screenshots/login.webp)
+
+### 5. Question and Answer Analysis
+
+![Question and Answer Analysis](screenshots/analysis.webp)
 
 ## 03. KEY FEATURES
 
